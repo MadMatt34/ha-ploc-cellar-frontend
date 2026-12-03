@@ -68,6 +68,7 @@ The **detailed wine view** opens when selecting a wine from the inventory, the d
 
 - [x] A browser supported by the Home Assistant interface is required.
 
+<!-- ha-marketplace:exclude-start -->
 ---
 
 ## 🧩 Installation
@@ -100,6 +101,7 @@ The **detailed wine view** opens when selecting a wine from the inventory, the d
 > [!NOTE]
 > In case of a manuel installation, when updating, replace the JavaScript file and add or increment the version in the resource URL (for example, `?v=2.0.0`) so that the browser loads the new version.
 
+<!-- ha-marketplace:exclude-end -->
 ---
 
 ## ⚙️ Card configuration
@@ -173,7 +175,7 @@ For bug reports, include the Home Assistant version, browser, frontend version o
 
 ---
 
-## 📚 Additional documentation
+## 📚 Additional technical documentation
 
 - [Additional documentation index](docs/README.md)
 - [Backend contract](docs/BACKEND_CONTRACT.md)

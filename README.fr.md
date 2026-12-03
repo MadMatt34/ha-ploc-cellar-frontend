@@ -68,6 +68,7 @@ La **fiche détaillée du vin** est ouverte depuis une sélection dans l'inventa
 
 - [x] Un navigateur pris en charge par l'interface Home Assistant est nécessaire.
 
+<!-- ha-marketplace:exclude-start -->
 ---
 
 ## 🧩 Installation
@@ -100,6 +101,7 @@ La **fiche détaillée du vin** est ouverte depuis une sélection dans l'inventa
 > [!NOTE]
 > Dans le cas d'une installation manuelle, lors d'une mise à jour, remplacer le fichier JavaScript et ajouter ou incrémenter la version dans l'URL de la ressource (par exemple `?v=2.0.0`) afin que le navigateur charge la nouvelle version.
 
+<!-- ha-marketplace:exclude-end -->
 ---
 
 ## ⚙️ Configuration des cartes
@@ -173,7 +175,7 @@ Pour signaler un problème, indiquer la version de Home Assistant, le navigateur
 
 ---
 
-## 📚 Documentation complémentaire
+## 📚 Documentation technique complémentaire
 
 - [Index de la documentation complémentaire](docs/README.fr.md)
 - [Contrat backend](docs/BACKEND_CONTRACT.fr.md)
