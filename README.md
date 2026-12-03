@@ -1,4 +1,4 @@
-# Ploc Cellar Cards for Home Assistant
+# Ploc Cellar - Cards for Home Assistant
 
 ![Ploc Cellar for Home Assistant](docs/banner.png)
 
@@ -13,7 +13,7 @@
 [❗ README en FRANÇAIS 🇫🇷 ❗](README.fr.md)
 
 Home Assistant dashboard display (Lovelace frontend) designed for the [Ploc Cellar integration](https://github.com/MadMatt34/ha-ploc-cellar).\
-🍷❤️
+❤️🍷
 
 ---
 
@@ -64,8 +64,8 @@ The **detailed wine view** opens when selecting a wine from the inventory, the d
 
 ## 📋 Requirements
 
-- [x] **The [Ploc Cellar integration](https://github.com/MadMatt34/ha-ploc-cellar) must be installed and configured in Home Assistant.**
-
+- [x] **The [Ploc Cellar integration](https://github.com/MadMatt34/ha-ploc-cellar) must be installed and configured in Home Assistant.**\
+    [![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=MadMatt34&repository=ha-ploc-cellar)
 - [x] A browser supported by the Home Assistant interface is required.
 
 <!-- ha-marketplace:exclude-start -->
@@ -73,29 +73,23 @@ The **detailed wine view** opens when selecting a wine from the inventory, the d
 
 ## 🧩 Installation
 
-### Option 1: Installation through Marketplace (📌 recommended)
+### - Option 1: Installation through Marketplace (📌 recommended)
 
-1. Open the **Ploc Cellar Cards** dashboard plugin in **Marketplace** in Home Assistant\
+1. Open the **Ploc Cellar Cards** dashboard plugin in the Home Assistant **Marketplace**\
     [![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=MadMatt34&repository=ha-ploc-cellar-frontend)
-
 2. Click **Install**, then proceed to the configuration steps.
 
-### Option 2: Manual installation
+### - Option 2: Manual installation
 
 1. Download `dist/ploc-cellar-card.js` from this repository.
-
 2. Copy this file to `/config/www/community/ha-ploc-cellar-frontend/`.
-
 3. Go to **Settings** → **Dashboards**.\
    Click the ⋮ menu (top right), then select **Resources**.\
    [![Open your Home Assistant instance and show your dashboard resources.](https://my.home-assistant.io/badges/lovelace_resources.svg)](https://my.home-assistant.io/redirect/lovelace_resources/)
-
 4. Click **Add resource** (bottom right).
-
 5. Enter the **URL** `/local/community/ha-ploc-cellar-frontend/ploc-cellar-card.js`.\
    Select **JavaScript module**.\
    Then click **Create**.
-
 6. Proceed to the configuration steps.
 
 > [!NOTE]
@@ -107,7 +101,6 @@ The **detailed wine view** opens when selecting a wine from the inventory, the d
 ## ⚙️ Card configuration
 
 1. Add a Ploc Cellar card from the dashboard card picker.
-
 2. Select the desired integration entry and, optionally, a card title.
 
 ### - 📊 Editing the 'Overview' card (`custom:ploc-cellar-card`)
@@ -140,7 +133,7 @@ The Rack editor groups general settings, rack selection format (dropdown or butt
 
 Cards load the inventory when initialized, then refresh after a successful synchronization by the [Ploc Cellar integration](https://github.com/MadMatt34/ha-ploc-cellar). No polling, manual refresh or entity ID is required. Each card receives only updates from the selected account. Non-admin users can use the `ploc_cellar/subscribe_sync` WebSocket command, scoped to the selected configuration entry; the public `ploc_cellar_sync_completed` event remains available for administrator automations.
 
-> [!NOTE]
+> [!IMPORTANT]
 > Cards communicate only with Home Assistant. They do not connect to PLOUD and do not store any PLOC credentials.
 
 ---
@@ -154,17 +147,14 @@ Cards load the inventory when initialized, then refresh after a successful synch
 ## 🛠️ Troubleshooting
 
 - **The card type is unavailable:** check that Ploc Cellar Cards is installed through Marketplace and that the `ploc-cellar-card.js` resource is registered for dashboards.
-
 - **The editor cannot find a cellar:** install and configure the backend integration first, then reload the dashboard editor.
-
 - **The card displays an error or no inventory:** check the selected configuration entry and consult Home Assistant logs for `ploc_cellar` errors.\
 [![Open your Home Assistant instance and show your Home Assistant logs.](https://my.home-assistant.io/badges/logs.svg)](https://my.home-assistant.io/redirect/logs/)
-
 - **The card does not refresh:** check backend/frontend compatibility and confirm that the card and synchronization use the same integration entry. Cards refresh after successful synchronization, without polling.
 
-[Open an issue on GitHub](https://github.com/MadMatt34/ha-ploc-cellar-frontend/issues/new):\
-For feature requests, provide as much detail as possible.\
-For bug reports, include the Home Assistant version, browser, frontend version or commit, card type, and relevant browser-console or Home Assistant log messages. Do not attach credentials or access tokens.
+**[Open an issue on GitHub](https://github.com/MadMatt34/ha-ploc-cellar-frontend/issues/new):**\
+💡 To suggest features or improvements, please provide as much detail as possible.\
+🐛 For bug reports, include the Home Assistant version, browser, frontend version or commit, card type, and relevant browser-console or Home Assistant log messages. Do not attach credentials or access tokens.
 
 ---
 
@@ -176,7 +166,7 @@ For bug reports, include the Home Assistant version, browser, frontend version o
 [![Open your Home Assistant instance and show your dashboard resources.](https://my.home-assistant.io/badges/lovelace_resources.svg)](https://my.home-assistant.io/redirect/lovelace_resources/)
 4. Reload the dashboard if needed.
 
-> [!IMPORTANT]
+> [!WARNING]
 > Uninstalling the cards does not remove the backend integration or its inventory.
 
 ---
