@@ -145,6 +145,12 @@ Cards load the inventory when initialized, then refresh after a successful synch
 
 ---
 
+## 🚧 Limitations and Known Issues
+
+- Displaying large wine cellars may consume more memory.
+
+---
+
 ## 🛠️ Troubleshooting
 
 - **The card type is unavailable:** check that Ploc Cellar Cards is installed through Marketplace and that the `ploc-cellar-card.js` resource is registered for dashboards.
@@ -196,7 +202,12 @@ If you find this dashboard useful, give the project a ⭐ on GitHub!
 
 ---
 
-## 🚀 Future Enhancements and Upcoming Releases
+## 🧪 Future Enhancements and Upcoming Releases
+
+- Support for different possible rack layouts, beyond the grid format.
+- Rack-level statistics.
+- Bottle consumption directly from Home Assistant (stock removal).
+- Other ideas? Feel free to make your suggestions...
 
 ---
 

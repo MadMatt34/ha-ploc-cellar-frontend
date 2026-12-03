@@ -145,6 +145,12 @@ Les cartes chargent l'inventaire à leur initialisation puis s'actualisent aprè
 
 ---
 
+## 🚧 Limitations et problèmes connus
+
+- L'affichage des caves de taille importante peut consommer plus de mémoire
+
+---
+
 ## 🛠️ Dépannage
 
 - **Le type de carte est indisponible :** vérifier que Ploc Cellar Cards est installé via Marketplace et que la ressource `ploc-cellar-card.js` est enregistrée pour les tableaux de bord.
@@ -196,7 +202,12 @@ Vous trouvez ce tableau de bord utile ? Ajoutez une ⭐ au projet sur GitHub !
 
 ---
 
-## 🚀 Evolutions et prochaines versions
+## 🧪 Evolutions et prochaines versions
+
+- Prendre en compte les différents formats de casiers possibles, autre que grille.
+- Etablir des statistiques par casier.
+- Consommation de bouteille depuis Home Assistant (sortie de stock).
+- Autres ? A vous de proposer...
 
 ---
 
