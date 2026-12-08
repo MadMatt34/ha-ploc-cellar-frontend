@@ -1,7 +1,7 @@
 {
   "name": "ploc-cellar-frontend",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.16.15",
   "type": "module",
   "scripts": {
     "check": "tsc --noEmit",
