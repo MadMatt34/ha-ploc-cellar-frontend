@@ -1111,7 +1111,7 @@ function $e(e) {
 		columns: t
 	}));
 }
-// \0@oxc-project+runtime@0.160.0/helpers/esm/decorate.js
+// \0@oxc-project+runtime@0.161.0/helpers/esm/decorate.js
 function L(e, t, n, r) {
 	var i = arguments.length, a = i < 3 ? t : r === null ? r = Object.getOwnPropertyDescriptor(t, n) : r, o;
 	if (typeof Reflect == "object" && typeof Reflect.decorate == "function") a = Reflect.decorate(e, t, n, r);
@@ -13250,7 +13250,7 @@ var B0 = function(e) {
 		this.dataTask.dirty();
 	}, t.prototype.getColorFromPalette = function(e, t, n) {
 		var r = this.ecModel, i = u_.prototype.getColorFromPalette.call(this, e, t, n);
-		return i ||= r.getColorFromPalette(e, t, n), i;
+		return i ||= r.getColorFromPalette(e, t, n);
 	}, t.prototype.coordDimToDataDim = function(e) {
 		return this.getRawData().mapDimensionsAll(e);
 	}, t.prototype.getProgressive = function() {
@@ -15908,7 +15908,7 @@ var i3 = q, a3 = U, o3 = typeof Int32Array > "u" ? Array : Int32Array, s3 = "e\0
 		i3(e) ? V(this._calculationInfo, e) : this._calculationInfo[e] = t;
 	}, e.prototype.getName = function(e) {
 		var t = this.getRawIndex(e), n = this._nameList[t];
-		return n == null && this._nameDimIdx != null && (n = p3(this, this._nameDimIdx, t)), n ??= "", n;
+		return n == null && this._nameDimIdx != null && (n = p3(this, this._nameDimIdx, t)), n ??= "";
 	}, e.prototype._getCategory = function(e, t) {
 		var n = this._store.get(e, t), r = this._store.getOrdinalMeta(e);
 		return r ? r.categories[n] : n;
@@ -16056,7 +16056,7 @@ var i3 = q, a3 = U, o3 = typeof Int32Array > "u" ? Array : Int32Array, s3 = "e\0
 			return hc(e._getCategory(t, n), null);
 		}, f3 = function(e, t) {
 			var n = e._idList[t];
-			return n == null && e._idDimIdx != null && (n = p3(e, e._idDimIdx, t)), n ??= s3 + t, n;
+			return n == null && e._idDimIdx != null && (n = p3(e, e._idDimIdx, t)), n ??= s3 + t;
 		}, m3 = function(e) {
 			return W(e) || (e = e == null ? [] : [e]), e;
 		}, g3 = function(t) {
@@ -18971,7 +18971,7 @@ function fx(e, t) {
 // node_modules/echarts/lib/component/tooltip/TooltipHTMLContent.js
 var px = dx(ux, "transition"), mx = dx(lx, "transform"), hx = "position:absolute;display:block;border-style:solid;white-space:nowrap;z-index:9999999;" + (z.transform3dSupported ? "will-change:transform;" : "");
 function gx(e) {
-	return e = e === "left" ? "right" : e === "right" ? "left" : e === "top" ? "bottom" : "top", e;
+	return e = e === "left" ? "right" : e === "right" ? "left" : e === "top" ? "bottom" : "top";
 }
 function _x(e, t, n) {
 	if (!K(n) || n === "inside") return "";
